@@ -9,5 +9,5 @@ fs.mkdirSync('dist',{recursive:true});
 for(const name of files)fs.copyFileSync(name,'dist/'+name);
 if(fs.existsSync('legacy-redirect.js'))fs.copyFileSync('legacy-redirect.js','dist/legacy-redirect.js');
 if(fs.existsSync('discovery.json'))require('./discovery-build.cjs');
-fs.writeFileSync('dist/deployment.json',JSON.stringify({commit:process.env.CF_PAGES_COMMIT_SHA||'local',privacyVersion:'1.2',termsVersion:'1.0'},null,2)+'\n');
+fs.writeFileSync('dist/deployment.json',JSON.stringify({commit:process.env.CF_PAGES_COMMIT_SHA||'local',privacyVersion:'1.3',termsVersion:'1.0'},null,2)+'\n');
 console.log('Built '+files.length+' public support assets.');

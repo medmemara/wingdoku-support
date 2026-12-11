@@ -1,5 +1,9 @@
 # Public document history
 
+## 2026-12-11 — Privacy policy 1.3
+
+- Added the Toss mini app, its device-stored user identifier and current ad-free operation in Korean and English.
+
 ## 2026-10-27 — Privacy policy 1.2
 
 - Clarified AdMob’s existing use of IP-derived approximate location in Korean and English.
