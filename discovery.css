@@ -1,2 +1,24 @@
 .discovery header,.discovery main,.discovery footer{max-width:1160px}.discovery header{justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:14px}.brand img{border-radius:15px}.brand strong{letter-spacing:.08em}.languages{gap:8px 18px;padding:8px 0 28px;font-size:14px}.languages [aria-current]{color:#ffda33;text-decoration-thickness:2px}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(30px,7vw,90px);align-items:center;padding:24px 0 44px}.hero h1{font-size:clamp(32px,4.2vw,54px);letter-spacing:-.025em;line-height:1.18;max-width:700px}.eyebrow{color:#8edaff;font-size:15px}.hero p{max-width:650px}.facts{font-size:14px;color:#ffdf5e}.release{color:#aabbd8;font-size:14px}.stores{display:flex;flex-wrap:wrap;gap:10px}.stores>span{display:inline-block;border:1px solid #516587;padding:8px 15px;border-radius:8px;color:#c3cfe5}.hero figure{margin:0;text-align:center}.game-screen{display:block;width:100%;max-width:340px;height:auto;margin:auto;border-radius:20px;border:1px solid #6987b3;box-shadow:0 15px 55px #0007}figcaption{font-size:13px;color:#b9c6e2;margin-top:12px}.details,.faq{border-top:1px solid #35415e;padding-top:12px}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 40px}.feature-grid section{margin:16px 0}.feature-grid>p{grid-column:1/-1;color:#b9c6e2}.discovery h3{font-size:19px;line-height:1.4;margin-bottom:10px}.discovery h3+p{margin-top:0}.faq{max-width:850px}.faq section{margin:22px 0 30px}.support{background:#192540;border:1px solid #3f5275;padding:12px 24px 28px;border-radius:16px;scroll-margin-top:20px}.support h2{margin-top:20px}.discovery footer{margin-top:45px}@media(max-width:700px){.hero{grid-template-columns:1fr;padding-top:0;gap:30px}.hero figure{max-width:320px;margin:auto}.feature-grid{grid-template-columns:1fr;gap:0}.discovery header>a:last-child{font-size:14px;text-align:right}.discovery main{padding-top:12px}.support{padding-inline:18px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
 .discovery h1{text-wrap:balance;hyphens:auto}html:lang(ko) .discovery h1{word-break:keep-all}
+
+.discovery .hero h1{margin:10px 0 18px}
+.discovery .hero .eyebrow{margin:0}
+.discovery .hero .facts{margin:16px 0 6px}
+.discovery .hero .release{margin:0}
+.discovery .hero .stores a{display:inline-flex;justify-content:center;align-items:center;min-height:48px}
+.discovery .hero .stores a:hover{background:#ffe778}
+.discovery .hero .stores a:focus-visible{outline-color:#93f2ff}
+html:lang(ko) .discovery p{word-break:keep-all}
+.discovery .hero>div,.discovery .hero figure{min-width:0}
+@media(max-width:700px){
+  .discovery header{padding-block:14px}
+  .discovery header img{width:48px;height:48px;border-radius:12px}
+  .discovery .languages{gap:4px 14px;padding-block:4px 16px}
+  .discovery .hero h1{font-size:clamp(28px,7.8vw,34px)}
+  .discovery .hero p{line-height:1.55}
+  .discovery .hero .stores a{flex:1 1 118px;padding:11px 10px;white-space:nowrap}
+}
+@media(max-width:350px){
+  .discovery .hero p{font-size:15px}
+  .discovery .hero .facts,.discovery .hero .release,.discovery .hero .eyebrow{font-size:13px}
+}

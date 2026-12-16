@@ -1,5 +1,10 @@
 # Public document history
 
+## 2026-12-16 — Game discovery and installation
+
+- Updated the game overview, search descriptions and questions in seven languages to cover 5,000 puzzles, the daily challenge and the Wingdoku IQ game score.
+- Linked the published iOS and Android apps from the visible store buttons and the page's structured data. Privacy, terms, account deletion and ad seller information are unchanged.
+
 ## 2026-12-11 — Privacy policy 1.3
 
 - Added the Toss mini app, its device-stored user identifier and current ad-free operation in Korean and English.
