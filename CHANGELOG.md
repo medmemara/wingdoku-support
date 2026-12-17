@@ -1,5 +1,10 @@
 # Public document history
 
+## 2026-12-17 — Privacy policy 1.4
+
+- Described Toss banner ads, optional rewarded ads and refill records in Korean and English.
+- Clarified that the AdMob section applies to the installed iOS and Android apps. Their ad settings and the terms of service stay the same.
+
 ## 2026-12-16 — Game discovery and installation
 
 - Updated the game overview, search descriptions and questions in seven languages to cover 5,000 puzzles, the daily challenge and the Wingdoku IQ game score.
