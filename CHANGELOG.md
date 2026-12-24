@@ -1,5 +1,13 @@
 # Public document history
 
+## 2026-12-24 — Privacy policy 1.7
+
+- The Pickle mini app now runs without a game server: progress stays in Pickle's device storage, with no ads, sign-in or global ranking. Its full version guide opens the App Store or Google Play.
+
+## 2026-12-24 — Privacy policy 1.6
+
+- Described Google Analytics (GA4) and its cookie choices on www.goyo.works, where the same text is published.
+
 ## 2026-12-24 — Privacy policy 1.5
 
 - Added the Pickle mini app, its relay through Pickle's mini app server and its ad-free operation in Korean and English.
