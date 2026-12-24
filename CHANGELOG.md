@@ -1,5 +1,10 @@
 # Public document history
 
+## 2026-12-24 — Privacy policy 1.5
+
+- Added the Pickle mini app, its relay through Pickle's mini app server and its ad-free operation in Korean and English.
+- Added a page that shows a one-time sign-in code for the Pickle mini app.
+
 ## 2026-12-17 — Privacy policy 1.4
 
 - Described Toss banner ads, optional rewarded ads and refill records in Korean and English.
