@@ -1,0 +1,18 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>윙도쿠 · 피클 로그인 코드</title><link rel="stylesheet" href="style.css"><style>#code{width:100%;padding:14px;border-radius:12px;border:1px solid #35415e;background:#1c2747;color:#edf4ff;font:16px ui-monospace,monospace}button.button{border:0;font-size:16px;margin-top:12px;cursor:pointer}</style></head><body>
+<header><img src="icon.png" alt="윙도쿠"><a href="./"><strong>WINGDOKU</strong><br>고객지원으로</a></header><main><h1>피클 로그인 코드</h1>
+<div id="ready" hidden><p>코드를 복사한 뒤 피클의 윙도쿠로 돌아가 붙여 넣어 주세요.</p><label for="code">로그인 코드</label><input id="code" readonly><button id="copy" class="button" type="button">코드 복사</button><p id="copied" role="status"></p><p class="note">직접 시작한 로그인에만 쓰세요. 다른 사람에게 코드를 보내지 마세요. 코드는 한 번만 쓸 수 있고 곧 만료됩니다.</p></div>
+<p id="missing">로그인 코드가 없습니다. 피클의 윙도쿠에서 <strong>설정 → 기록과 계정</strong>을 열고 로그인을 다시 시작해 주세요.</p>
+</main><script>
+(()=>{
+  const code=new URLSearchParams(location.search).get('code');
+  // 주소창과 방문 기록에 코드를 남기지 않는다.
+  if(location.search||location.hash)history.replaceState(null,'',location.pathname);
+  if(!code||!/^[A-Za-z0-9_-]{8,200}$/.test(code))return;
+  const field=document.getElementById('code'),note=document.getElementById('copied');
+  field.value=code;document.getElementById('ready').hidden=false;document.getElementById('missing').hidden=true;
+  document.getElementById('copy').onclick=async()=>{
+    try{await navigator.clipboard.writeText(code);note.textContent='복사했습니다. 피클로 돌아가 붙여 넣어 주세요.';}
+    catch{field.focus();field.select();note.textContent='코드를 길게 눌러 복사해 주세요.';}
+  };
+})();
+</script></body></html>
