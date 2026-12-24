@@ -14,5 +14,5 @@ for(const name of files.filter(name=>/^(privacy|terms|delete-account)(-en)?\.htm
 }
 if(fs.existsSync('legacy-redirect.js'))fs.copyFileSync('legacy-redirect.js','dist/legacy-redirect.js');
 if(fs.existsSync('discovery.json'))require('./discovery-build.cjs');
-fs.writeFileSync('dist/deployment.json',JSON.stringify({commit:process.env.CF_PAGES_COMMIT_SHA||'local',privacyVersion:'1.5',termsVersion:'1.0'},null,2)+'\n');
+fs.writeFileSync('dist/deployment.json',JSON.stringify({commit:process.env.CF_PAGES_COMMIT_SHA||'local',privacyVersion:'1.6',termsVersion:'1.0'},null,2)+'\n');
 console.log('Built '+files.length+' public support assets.');
